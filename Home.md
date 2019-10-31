@@ -11,8 +11,10 @@ https://github.com/BioroboticsLab/bb_irflash
 ### Recording
 The code to record video data from XIMEA or FLEA3 cams can be found here:
 https://github.com/BioroboticsLab/bb_imgacquisition
+
 Software to generate image statistics during the recording can be found here:
 https://github.com/BioroboticsLab/bb_statistics
+
 Software for a live display of images, decodings, population, and more can be found here:
 https://github.com/BioroboticsLab/bb_live
 
@@ -26,6 +28,7 @@ The following tools are required to process the video files and extract individu
 ## Localizing and Detection Pipeline
 The toolchain to localize bees and decode tags in images and videos can be found here:
 https://github.com/BioroboticsLab/bb_pipeline
+
 The resulting data will be stored in the [bb_binary](https://github.com/BioroboticsLab/bb_binary) format
 
 ## Bee Tracking
@@ -35,8 +38,10 @@ https://github.com/BioroboticsLab/bb_tracking
 ## Productivity
 Helper tools to interact with a database based on the tracking results can be found here:
 https://github.com/BioroboticsLab/bb_behavior
+
 Helper tools to convert and draw BeesBook tags, detect fiducial markers, and more can be found here:
 https://github.com/BioroboticsLab/bb_utils
+
 Software for a server that can be used in an API to retrieve image data from frame IDs can be found here:
 https://github.com/BioroboticsLab/beesbook_backend
 
