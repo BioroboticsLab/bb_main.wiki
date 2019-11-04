@@ -61,4 +61,5 @@ https://github.com/BioroboticsLab/beetag_app
 The waggle dance software needs at least 60FPS cameras (low resolution is fine).
 It can be found here:
 https://github.com/nebw/wdd2/
+
 ![](https://github.com/BioroboticsLab/bb_main/blob/master/images/wdd.gif)
