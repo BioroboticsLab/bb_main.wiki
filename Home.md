@@ -59,7 +59,7 @@ https://github.com/BioroboticsLab/beesbook_backend
 Android-App to decode markers with your phone:
 https://github.com/BioroboticsLab/beetag_app
 
-![](https://github.com/BioroboticsLab/bb_main/blob/master/images/beetag_app.jpg | width=200)
+<img src="https://github.com/BioroboticsLab/bb_main/blob/master/images/beetag_app.jpg" width="200">
 
 ## High-Speed Waggle Dance Recognition
 The waggle dance software needs at least 60FPS cameras (low resolution is fine).
