@@ -54,7 +54,7 @@ https://github.com/BioroboticsLab/bb_utils
 Software for a server that can be used in an API to retrieve image data from frame IDs can be found here:
 https://github.com/BioroboticsLab/beesbook_backend
 
-Android-App to decode markers with your phone
+Android-App to decode markers with your phone:
 https://github.com/BioroboticsLab/beetag_app
 
 ## High-Speed Waggle Dance Recognition
