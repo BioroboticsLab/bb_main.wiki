@@ -44,6 +44,8 @@ The resulting data will be stored in the [bb_binary](https://github.com/Biorobot
 The software to apply camera homographies, link detections (marked and unmarked) over time, assign unique track identifiers, and correct tag decoding errors can be found here:
 https://github.com/BioroboticsLab/bb_tracking
 
+![](https://github.com/BioroboticsLab/bb_main/blob/master/images/tracking.gif)
+
 ## Productivity
 Helper tools to interact with a database based on the tracking results can be found here:
 https://github.com/BioroboticsLab/bb_behavior
