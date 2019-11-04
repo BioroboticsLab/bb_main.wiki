@@ -1,4 +1,4 @@
-# BeesBook Recording System
+# BeesBook: Tracking All Honeybees in the Observation Hive Over Their Lifetimes
 This page gives an overview about the required hard- and software to setup a BeesBook Recording System.
 
 Want to know what the BeesBook system is? Read these papers:
@@ -7,6 +7,8 @@ Want to know what the BeesBook system is? Read these papers:
 * [Detecting and decoding honeybee markers (Wild et al. 2018)](https://arxiv.org/abs/1802.04557)
 * [Lifetime Tracking (Boenisch et al. 2018)](https://www.frontiersin.org/articles/10.3389/frobt.2018.00035/full)
 
+Want to set up a BeesBook system and want to know what to buy? Check out our shopping list on Google Docs:
+https://docs.google.com/spreadsheets/d/1z-Vb9nyhvx-7WNBayCk0QtEguCbCXwpLEP0vvgKUmIA/edit?usp=sharing
 
 ## HD Recording
 The following software is required for long-term recording of HD videos.
