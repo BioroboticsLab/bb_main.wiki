@@ -1,5 +1,5 @@
 # BeesBook: Tracking All Honeybees in the Observation Hive Over Their Lifetimes
-This page gives an overview about the required hard- and software to setup a BeesBook Recording System.
+This page gives an overview about the required hard- and software to setup a BeesBook System.
 
 Want to know what the BeesBook system is? Read these papers:
 * [BeesBook Concept (Wario et al. 2015)](https://www.frontiersin.org/articles/10.3389/fevo.2015.00103/full)
