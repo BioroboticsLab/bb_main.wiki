@@ -29,6 +29,9 @@ https://github.com/BioroboticsLab/bb_statistics
 Software for a live display of images, decodings, population, and more can be found here:
 https://github.com/BioroboticsLab/bb_live
 
+Software for a RaspberryPi and a connected camera that measures activity and records video snippets when there is activity (e.g. for an additional exit camera or for smart feeders) is here:
+https://github.com/BioroboticsLab/bb_raspicam
+
 ### Video Archival Storage
 Code to send the generated video files to an arbitrary mount can be found here:
 https://github.com/BioroboticsLab/bb_imgstorage_nfs
@@ -48,6 +51,9 @@ https://github.com/BioroboticsLab/bb_tracking
 
 ![](https://github.com/BioroboticsLab/bb_main/blob/master/images/tracking.gif?raw=True)
 
+A graphical user interface to annotate own detections to create training data for a tracking classifier is here:
+https://github.com/BioroboticsLab/bb_analysis
+
 ## Productivity
 Helper tools to interact with a database based on the tracking results can be found here:
 https://github.com/BioroboticsLab/bb_behavior
@@ -63,9 +69,39 @@ https://github.com/BioroboticsLab/beetag_app
 
 <img src="https://github.com/BioroboticsLab/bb_main/blob/master/images/beetag_app.jpg?raw=True" width="400">
 
+Software to analyze social networks using spectral decomposition over time:
+https://github.com/BioroboticsLab/bb_network_decomposition
+
+Software to extract the circadian rhythm of an individual:
+https://github.com/BioroboticsLab/bb_circadian
+
+Software to train and apply a dance/following classifier:
+https://github.com/BioroboticsLab/bb_dance_networks
+
 ## High-Speed Waggle Dance Recognition
-The waggle dance software needs at least 60FPS cameras (low resolution is fine).
+The waggle dance software (WDD) needs at least 60FPS cameras (low resolution is fine).
 It can be found here:
 https://github.com/nebw/wdd2/
 
 ![](https://github.com/BioroboticsLab/bb_main/blob/master/images/wdd.gif?raw=True)
+
+The WDD can optionally use a neural network to improve precision (and detect some other vibratory behaviors).
+The code to train and apply the network is here:
+https://github.com/BioroboticsLab/bb_wdd_filter
+
+Software with a basic GUI to connect to the WDD and do some live postprocessing for experimental control is here:
+https://github.com/walachey/wdd_bridge/
+
+## Legacy
+Old tracking software:
+https://github.com/BioroboticsLab/bb_tracking_2016
+
+Old waggle dance detector:
+https://github.com/BioroboticsLab/bb_wdd
+
+Software to stitch images when one side is recorded by two cameras:
+https://github.com/BioroboticsLab/bb_stitcher
+
+Software to figure out stitching intervals for bb_stitcher:
+https://github.com/BioroboticsLab/bb_interval_determination
+
