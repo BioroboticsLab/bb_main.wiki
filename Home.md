@@ -10,7 +10,7 @@ Want to know what the BeesBook system is? Read these papers:
 Want to set up a BeesBook system and want to know what to buy? Check out our shopping list on Google Docs:
 https://docs.google.com/spreadsheets/d/1z-Vb9nyhvx-7WNBayCk0QtEguCbCXwpLEP0vvgKUmIA/edit?usp=sharing
 
-![](https://github.com/BioroboticsLab/bb_main/blob/master/images/beesbook_detections.jpg)
+![](https://github.com/BioroboticsLab/bb_main/blob/master/images/beesbook_detections.jpg?raw=True)
 
 ## HD Recording
 The following software is required for long-term recording of HD videos.
@@ -46,7 +46,7 @@ The resulting data will be stored in the [bb_binary](https://github.com/Biorobot
 The software to apply camera homographies, link detections (marked and unmarked) over time, assign unique track identifiers, and correct tag decoding errors can be found here:
 https://github.com/BioroboticsLab/bb_tracking
 
-![](https://github.com/BioroboticsLab/bb_main/blob/master/images/tracking.gif)
+![](https://github.com/BioroboticsLab/bb_main/blob/master/images/tracking.gif?raw=True)
 
 ## Productivity
 Helper tools to interact with a database based on the tracking results can be found here:
@@ -61,11 +61,11 @@ https://github.com/BioroboticsLab/beesbook_backend
 Android-App to decode markers with your phone:
 https://github.com/BioroboticsLab/beetag_app
 
-<img src="https://github.com/BioroboticsLab/bb_main/blob/master/images/beetag_app.jpg" width="400">
+<img src="https://github.com/BioroboticsLab/bb_main/blob/master/images/beetag_app.jpg?raw=True" width="400">
 
 ## High-Speed Waggle Dance Recognition
 The waggle dance software needs at least 60FPS cameras (low resolution is fine).
 It can be found here:
 https://github.com/nebw/wdd2/
 
-![](https://github.com/BioroboticsLab/bb_main/blob/master/images/wdd.gif)
+![](https://github.com/BioroboticsLab/bb_main/blob/master/images/wdd.gif?raw=True)
