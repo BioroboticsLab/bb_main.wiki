@@ -7,6 +7,11 @@ Want to know what the BeesBook system is? Read these papers:
 * [Detecting and decoding honeybee markers (Wild et al. 2018)](https://arxiv.org/abs/1802.04557)
 * [Lifetime Tracking (Boenisch et al. 2018)](https://www.frontiersin.org/articles/10.3389/frobt.2018.00035/full)
 
+Publications using the BeesBook system
+* [Social Network Analysis (Wild et al. 2021](https://www.nature.com/articles/s41467-021-21212-5)
+* [Behavioral Variation Analysis (Smith et al. 2021](https://www.sciencedirect.com/science/article/pii/S2589004222011142)
+
+
 Want to set up a BeesBook system and want to know what to buy? Check out our shopping list on Google Docs:
 https://docs.google.com/spreadsheets/d/1z-Vb9nyhvx-7WNBayCk0QtEguCbCXwpLEP0vvgKUmIA/edit?usp=sharing
 
