@@ -69,6 +69,7 @@ https://github.com/BioroboticsLab/beetag_app
 
 <img src="https://github.com/BioroboticsLab/bb_main/blob/master/images/beetag_app.jpg?raw=True" width="400">
 
+## Data Analysis
 Software to analyze social networks using spectral decomposition over time:
 https://github.com/BioroboticsLab/bb_network_decomposition
 
