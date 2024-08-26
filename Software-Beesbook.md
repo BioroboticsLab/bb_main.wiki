@@ -1,0 +1,46 @@
+
+# Beesbook detection and tracking software
+
+
+### Example - Getting Started
+To test the video processing pipeline, use the example jupyter notebook on Colab.  You can track an example video or upload your own.
+- [Colab example notebook]()
+
+To install locally, run the install script (tested on Ubuntu 20+ and Mac), and get started with the example jupyter notebook (run in the installed 'beesbook' environment).
+- [Install script](https://github.com/BioroboticsLab/bb_main/blob/update/code/install_update_beesbook_pipeline.sh)
+- [Example notebook](https://github.com/BioroboticsLab/bb_main/blob/update/code/Example_Video_Tracking_with_Beesbook.ipynb)
+
+## Packages
+The following tools are used to process to video files and extract individual bee detections and tracks, and perform related functions.  The core packages include bb_binary, bb_pipeline, bb_tracking, bb_behavior, and bb_utils.  Other useful tools include bb_analysis, beesbook_backend, and beetag_app.
+
+### Localizing and Detection Pipeline
+The toolchain to localize bees and decode tags in images and videos can be found here:
+- [bb_pipeline](https://github.com/BioroboticsLab/bb_pipeline)
+
+The resulting data will be stored in the bb_binary format:
+- [bb_binary](https://github.com/BioroboticsLab/bb_binary)
+
+
+### Bee Tracking
+The code to apply camera homographies, link detections (marked and unmarked) over time, assign unique track identifiers, and correct tag decoding errors can be found here:
+- [bb_tracking](https://github.com/BioroboticsLab/bb_tracking)
+
+![](https://github.com/BioroboticsLab/bb_main/blob/master/images/tracking.gif?raw=True)
+
+A graphical user interface to annotate own detections to create training data for a tracking classifier is here:
+- [bb_analysis](https://github.com/BioroboticsLab/bb_analysis)
+
+### Productivity
+Code to run tracking and interact with a database based on the tracking results can be found here:
+- [bb_behavior](https://github.com/BioroboticsLab/bb_behavior)
+
+Helper tools to convert and draw BeesBook tags, detect fiducial markers, and more can be found here:
+- [bb_utils](https://github.com/BioroboticsLab/bb_utils)
+
+Software for a server that can be used in an API to retrieve image data from frame IDs can be found here:
+- [beesbook_backend](https://github.com/BioroboticsLab/beesbook_backend)
+
+Android-App to decode markers with your phone:
+- [beetag_app](https://github.com/BioroboticsLab/beetag_app)
+
+<img src="https://github.com/BioroboticsLab/bb_main/blob/master/images/beetag_app.jpg?raw=True" width="400">
