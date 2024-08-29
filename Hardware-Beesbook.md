@@ -42,7 +42,7 @@ Software for a RaspberryPi and a connected camera that measures activity and rec
 - [bb_raspicam](https://github.com/BioroboticsLab/bb_raspicam)
 
 The 3D printer files for the feeder cam design:
-- [Feedercam2.3](https://github.com/BioroboticsLab/bb_main/design_plans/feedercam_3Dprinter_plans)
+- [Feedercam2.3](https://github.com/BioroboticsLab/bb_main/tree/master/design_plans/feedercam_3Dprinter_plans)
 
 
 ## Recording temperature inside the hives
