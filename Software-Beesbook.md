@@ -8,8 +8,8 @@ To test the video processing pipeline, use the example Jupyter notebook on Colab
 
 
 To install locally, run the install script (tested on Ubuntu 20+ and Mac), and get started with the example jupyter notebook (run in the installed 'beesbook' environment).
-- [Install script](https://github.com/BioroboticsLab/bb_main/blob/update/code/install_update_beesbook_pipeline.sh)
-- [Example notebook](https://github.com/BioroboticsLab/bb_main/blob/update/code/Example_Video_Tracking_with_Beesbook.ipynb)
+- [Install script](https://github.com/BioroboticsLab/bb_main/blob/master/code/install_update_beesbook_pipeline.sh)
+- [Example notebook](https://github.com/BioroboticsLab/bb_main/blob/master/code/Example_Video_Tracking_with_Beesbook.ipynb)
 
 ## Packages
 The following tools are used to process to video files and extract individual bee detections and tracks, and perform related functions.  The core packages include bb_binary, bb_pipeline, bb_pipeline_models, bb_tracking, bb_behavior, and bb_utils.  Other useful tools include bb_analysis, beesbook_backend, and beetag_app.
