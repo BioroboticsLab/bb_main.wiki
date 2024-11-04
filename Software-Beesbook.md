@@ -39,6 +39,9 @@ Code to run tracking and interact with a database based on the tracking results 
 Helper tools to convert and draw BeesBook tags, detect fiducial markers, and more can be found here:
 - [bb_utils](https://github.com/BioroboticsLab/bb_utils)
 
+Python scripts to generate templates with the BeesBook binary code
+- [bb_tags](https://github.com/BioroboticsLab/bb_tags])
+
 Software for a server that can be used in an API to retrieve image data from frame IDs can be found here:
 - [beesbook_backend](https://github.com/BioroboticsLab/beesbook_backend)
 
