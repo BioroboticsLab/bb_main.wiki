@@ -8,7 +8,7 @@ To test the video processing pipeline, use the example Jupyter notebook on Colab
 
 
 To install locally, run the install script (tested on Ubuntu 20+ and Mac), and get started with the example jupyter notebook (run in the installed 'beesbook' environment).
-- [Install script](https://github.com/BioroboticsLab/bb_main/blob/master/code/install_update_beesbook_pipeline.sh)
+- [Install script](https://github.com/BioroboticsLab/bb_main/blob/master/code/install_update_beesbook_pipeline.sh).  Note that for GPU support on Linux, Nvidia and CUDA drivers are needed also; follow the Nvidia driver installation instructions at [bb_imgacquisition  - Basler Support](https://github.com/BioroboticsLab/bb_imgacquisition/tree/basler_support)
 - [Example notebook](https://github.com/BioroboticsLab/bb_main/blob/master/code/Example_Video_Tracking_with_Beesbook.ipynb)
 
 ## Packages
