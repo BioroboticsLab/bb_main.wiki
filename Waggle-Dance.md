@@ -13,3 +13,9 @@ The code to train and apply the network is here:
 Software with a basic GUI to connect to the WDD and do some live postprocessing for experimental control is here:
 - [wdd_bridge](https://github.com/walachey/wdd_bridge/)
 
+Tool with a GUI interface to annotate videos with the location, direction, and timing of honey bee waggle dances in an observation hive:
+- [bb_waggledance_annotator](https://github.com/BioroboticsLab/bb_waggledance_annotator)
+
+![](https://github.com/BioroboticsLab/bb_main/blob/master/images/waggle_annotator_tool.png?raw=True)
+
+
