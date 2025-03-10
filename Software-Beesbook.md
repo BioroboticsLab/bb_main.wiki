@@ -46,6 +46,10 @@ Python scripts to generate templates with the BeesBook binary code
 A browser-based GUI interface for recording videos and running the Beesbook detection and tracking pipeline:
 - [bb_gui](https://github.com/BioroboticsLab/bb_gui)
 
+Code to read and save temperature from ds18b20 temperature sensors (which can be placed in a hive comb) with Arduino and Python:
+- [bb_temperatureloggers](https://github.com/BioroboticsLab/bb_temperatureloggers)
+
+
 Software for a server that can be used in an API to retrieve image data from frame IDs can be found here:
 - [beesbook_backend](https://github.com/BioroboticsLab/beesbook_backend)
 
