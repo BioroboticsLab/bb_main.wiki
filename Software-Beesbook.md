@@ -38,14 +38,18 @@ Code to run tracking and interact with a database based on the tracking results 
 
 Helper tools to convert and draw BeesBook tags, detect fiducial markers, and more can be found here:
 - [bb_utils](https://github.com/BioroboticsLab/bb_utils)
+- [PDF with fiducial (placement) markers already generated](https://github.com/BioroboticsLab/bb_main/blob/master/images/fiducial_placement_marker_grid.pdf)
 
 Python scripts to generate templates with the BeesBook binary code
 - [bb_tags](https://github.com/BioroboticsLab/bb_tags)
 
+A browser-based GUI interface for recording videos and running the Beesbook detection and tracking pipeline:
+- [bb_gui](https://github.com/BioroboticsLab/bb_gui)
+
 Software for a server that can be used in an API to retrieve image data from frame IDs can be found here:
 - [beesbook_backend](https://github.com/BioroboticsLab/beesbook_backend)
 
-Android-App to decode markers with your phone:
+Android-App to decode markers with your phone (outdated):
 - [beetag_app](https://github.com/BioroboticsLab/beetag_app)
 
 <img src="https://github.com/BioroboticsLab/bb_main/blob/master/images/beetag_app.jpg?raw=True" width="400">
